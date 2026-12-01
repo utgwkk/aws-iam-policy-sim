@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.0.32](https://github.com/utgwkk/aws-iam-policy-sim/compare/v0.0.31...v0.0.32) - 2026-12-01
+
+- build(deps): bump the aws-sdk-go-v2 group with 3 updates by @dependabot[bot] in https://github.com/utgwkk/aws-iam-policy-sim/pull/119
+
 ## [v0.0.31](https://github.com/utgwkk/aws-iam-policy-sim/compare/v0.0.30...v0.0.31) - 2026-11-30
 
 - build(deps): bump the aws-sdk-go-v2 group with 3 updates by @dependabot[bot] in https://github.com/utgwkk/aws-iam-policy-sim/pull/117

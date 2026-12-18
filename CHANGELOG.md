@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.0.37](https://github.com/utgwkk/aws-iam-policy-sim/compare/v0.0.36...v0.0.37) - 2026-12-18
+
+- chore: use client-id instead of app-id by @utgwkk in https://github.com/utgwkk/aws-iam-policy-sim/pull/129
+- Lock GitHub Actions dependencies with actions.lock by @utgwkk in https://github.com/utgwkk/aws-iam-policy-sim/pull/131
+- build(deps): bump the aws-sdk-go-v2 group with 3 updates by @dependabot[bot] in https://github.com/utgwkk/aws-iam-policy-sim/pull/132
+
 ## [v0.0.36](https://github.com/utgwkk/aws-iam-policy-sim/compare/v0.0.35...v0.0.36) - 2026-12-14
 
 - build(deps): bump the aws-sdk-go-v2 group with 3 updates by @dependabot[bot] in https://github.com/utgwkk/aws-iam-policy-sim/pull/127

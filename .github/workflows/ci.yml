@@ -48,7 +48,7 @@ jobs:
         with:
           go-version: stable
       - name: Configure AWS credentials
-        uses: aws-actions/configure-aws-credentials@v6.3.2
+        uses: aws-actions/configure-aws-credentials@v6.3.3
         with:
           role-to-assume: arn:aws:iam::358646809117:role/aws-iam-policy-sim-e2e
           aws-region: ap-northeast-1

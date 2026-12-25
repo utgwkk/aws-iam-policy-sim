@@ -1,5 +1,13 @@
 # Changelog
 
+## [v0.0.38](https://github.com/utgwkk/aws-iam-policy-sim/compare/v0.0.37...v0.0.38) - 2026-12-25
+
+- build(deps): bump Songmu/tagpr from 1.22.0 to 1.22.1 by @dependabot[bot] in https://github.com/utgwkk/aws-iam-policy-sim/pull/135
+- build(deps): bump actions/create-github-app-token from 3.4.0 to 3.5.0 by @dependabot[bot] in https://github.com/utgwkk/aws-iam-policy-sim/pull/136
+- build(deps): bump the aws-sdk-go-v2 group with 3 updates by @dependabot[bot] in https://github.com/utgwkk/aws-iam-policy-sim/pull/134
+- build(deps): bump aws-actions/configure-aws-credentials from 6.3.2 to 6.3.3 by @dependabot[bot] in https://github.com/utgwkk/aws-iam-policy-sim/pull/133
+- build(deps): bump golangci/golangci-lint-action from 9.3.0 to 10.0.0 by @dependabot[bot] in https://github.com/utgwkk/aws-iam-policy-sim/pull/137
+
 ## [v0.0.37](https://github.com/utgwkk/aws-iam-policy-sim/compare/v0.0.36...v0.0.37) - 2026-12-18
 
 - chore: use client-id instead of app-id by @utgwkk in https://github.com/utgwkk/aws-iam-policy-sim/pull/129

@@ -11,7 +11,7 @@ workflows:
     '.github/workflows/tagpr.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.4.0'
-        - 'songmu/tagpr@v1.22.0'
+        - 'songmu/tagpr@v1.22.1'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -38,8 +38,8 @@ dependencies:
         commit: 'sha1-ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a'
         owner_id: 35628013
         repo_id: 232539879
-    'songmu/tagpr@v1.22.0':
-        ref: 'v1.22.0'
-        commit: 'sha1-047aec4b6c0ce166f52958b5a97f5a3d927fd65b'
+    'songmu/tagpr@v1.22.1':
+        ref: 'v1.22.1'
+        commit: 'sha1-73186501bab29a71f1a712b7b2268ee84ba29ed4'
         owner_id: 177122
         repo_id: 524603982

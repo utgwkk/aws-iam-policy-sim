@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.0.39](https://github.com/utgwkk/aws-iam-policy-sim/compare/v0.0.38...v0.0.39) - 2027-01-01
+
+- build(deps): bump the aws-sdk-go-v2 group with 3 updates by @dependabot[bot] in https://github.com/utgwkk/aws-iam-policy-sim/pull/139
+
 ## [v0.0.38](https://github.com/utgwkk/aws-iam-policy-sim/compare/v0.0.37...v0.0.38) - 2026-12-25
 
 - build(deps): bump Songmu/tagpr from 1.22.0 to 1.22.1 by @dependabot[bot] in https://github.com/utgwkk/aws-iam-policy-sim/pull/135
